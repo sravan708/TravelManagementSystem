@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "CarrentalApplication",
+            "request": "launch",
+            "mainClass": "com.klu.carrental.CarrentalApplication",
+            "projectName": "carrental"
+        },
+        {
+            "name": "Attach to Chrome",
+            "port": 9222,
+            "request": "attach",
+            "type": "chrome",
+            "webRoot": ""
+        }
+    ]
+}
